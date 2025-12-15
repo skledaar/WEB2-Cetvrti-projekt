@@ -1,0 +1,6 @@
+.slide {
+   height: calc(100vh - 3rem);
+   flex: 0 0 100%;
+   min-width: 100%;
+   scroll-snap-align: start;
+}
